@@ -230,3 +230,5 @@ body.print-doc .rise{opacity:1;transform:none;animation:none}
 body.cv.one-page{font-size:12.5px;line-height:1.45;padding:28px 34px}.one-page h1{font-size:28px}.one-page section{margin-top:14px}.one-page .cv-item{margin-bottom:8px}
 .one-page h2{margin-bottom:8px}
 @media print{.nav,.menu-btn,.filters,.f-in,.menu-input{display:none!important}details.earlier>*{display:block}details.earlier>summary{display:block}.card{break-inside:avoid}}
+
+.show-logo.round,.case-logo.round{background:none;padding:0;border-radius:50%}
