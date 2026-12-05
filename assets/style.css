@@ -210,7 +210,7 @@ details.earlier .timeline{margin:12px 12px 0 16px}.hero{padding:40px 0 48px}.her
 .contact-list li{grid-template-columns:1fr;gap:2px}.eco-list li{grid-template-columns:1fr;gap:4px}.case-grid{grid-template-columns:1fr;gap:24px;padding:48px 0}
 .toc{position:static}.case-title{flex-direction:column;align-items:flex-start}.case-logo{width:84px;height:84px}.case-sec{grid-template-columns:1fr;gap:4px}
 .node{font-size:11px;padding:5px 9px}.wrap{width:min(1200px,100% - 32px)}.cards{grid-template-columns:1fr}
-.portrait{justify-self:center;width:min(100% - 22px,340px);margin-right:22px}.portrait .frame{inset:14px -14px -14px 14px}
+.portrait{justify-self:stretch;width:100%;max-width:none;margin:0}.portrait .frame{display:none}.nav-in>.brand{margin-right:auto}
 .hero .actions{gap:10px}.hero .actions .btn{flex:1 1 140px;justify-content:center}.hero .actions .btn-ghost{border-color:var(--line)}
 .tl-item{padding:0 0 40px 22px}.show .show-media.brand,.show.compact .show-media.brand{aspect-ratio:auto;min-height:220px;padding:32px 16px;box-sizing:border-box;min-width:0}.show-logo{width:104px}
 .show-foot .btn-ghost{border-color:var(--line)}}
